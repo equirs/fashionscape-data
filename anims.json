@@ -18,11 +18,12 @@
       "name": "upright weapon",
       "item_ids": [6526, 7637, 7638, 10010, 12373, 22978, 22516, 26517, 29000],
       "contains": [
-        "halberd", "crozier", "hasta", "sceptre", "trident", "blowpipe", "partisan", "wand", "mjolnir",
+        "halberd", "crozier", "hasta", "trident", "blowpipe", "partisan", "mjolnir",
         "rod of ivandis", "comp bow", "eye of ayak", "belle's folly", "shadowflame quadrant"
       ],
       "regex": [
-        "(?<!hunter's |zamorakian |sun)spear", "(?<!nightmare |guthix |saradomin |zamorak |nutcracker )staff(?! of collection)"
+        "(?<!hunter's |zamorakian |sun|blue moon )spear", "(?<!corrupted |crystal )sceptre", "(?<!noose )wand",
+        "(?<!nightmare |guthix |saradomin |zamorak |nutcracker )staff(?! of collection)"
       ],
       "notes": "holding weapon fully upright, used for most magic staves and very tall weapons"
     },
@@ -43,7 +44,7 @@
       "name": "banner",
       "item_ids": [27580, 27586],
       "contains": ["rat pole", "flag"],
-      "regex": ["(?<!protest )banner"],
+      "regex": ["(?<!protest |demonic pacts )banner"],
       "notes": "for the tallest weapon slot items"
     },
     {
@@ -65,7 +66,7 @@
     {
       "id": 1713,
       "name": "zamorakian spear",
-      "item_ids": [11824, 28988, 33722],
+      "item_ids": [11824, 28988, 29849, 33722],
       "notes": "two-handed, unlike normal spears"
     },
     {
@@ -77,13 +78,19 @@
     {
       "id": 1832,
       "name": "rubber chicken",
-      "item_ids": [4566, 20590],
-      "notes": "also the stale baguette"
+      "item_ids": [4566, 20590, 35084, 35086, 35088, 35090],
+      "notes": "also the stale baguette + wrapping paper"
     },
     {
       "id": 1837,
       "name": "easter basket",
       "item_ids": [4565]
+    },
+    {
+      "id": 2040,
+      "name": "stone bowl",
+      "item_ids": [4704],
+      "notes": "Tears of Guthix"
     },
     {
       "id": 2061,
@@ -167,7 +174,7 @@
     {
       "id": 4591,
       "name": "crossbow",
-      "regex": ["(?<!karil's )crossbow"]
+      "regex": ["(?<!karil's )crossbow(?! \\(or\\))"]
     },
     {
       "id": 4646,
@@ -225,7 +232,7 @@
     {
       "id": 7053,
       "name": "godsword",
-      "item_ids": [11838, 12808, 12809, 20164, 30367, 34035, 34027],
+      "item_ids": [11838, 12808, 12809, 20164, 30367, 34035],
       "contains": ["godsword"],
       "note": "the iconic flowing cape anim"
     },
@@ -287,6 +294,16 @@
       "item_ids": [25822],
       "contains": ["vexillum"],
       "notes": "also protest banner"
+    },
+    {
+      "id": 9161,
+      "name": "rune crossbow (or)",
+      "item_ids": [26486]
+    },
+    {
+      "id": 9263,
+      "name": "demonic pacts banner",
+      "item_ids": [33299]
     },
     {
       "id": 9341,
@@ -358,6 +375,21 @@
       "id": 13696,
       "name": "christmas dinner",
       "item_ids": [32934]
+    },
+    {
+      "id": 14251,
+      "name": "crimson kisten",
+      "item_ids": [33631]
+    },
+    {
+      "id": 14465,
+      "name": "hallowfell",
+      "item_ids": [34027]
+    },
+    {
+      "id": 15118,
+      "name": "obligator",
+      "item_ids": [34715, 34717]
     }
   ]
 }
